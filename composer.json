@@ -19,12 +19,12 @@
         }
     },
     "require": {
-        "laravel/framework": "^v12.60",
-        "arbory/arbory": "^5"
+        "laravel/framework": "^12.60|^13",
+        "arbory/arbory": "^5|^6"
     },
     "require-dev": {
         "cubesystems/static-analysers": "^6.0",
-        "orchestra/testbench": "^v10.11",
+        "orchestra/testbench": "^10.11|^11",
         "psr/simple-cache": "^3"
     },
     "extra": {
